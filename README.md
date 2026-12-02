@@ -255,3 +255,5 @@ curl -i 'http://127.0.0.1:4000/api/error?status=503'
 For manual database verification after initialization: list tasks, create one, fetch it, update it, then delete that newly created task. Check that a second backend sees the same data. Do not delete pre-existing tasks just to verify the API.
 
 If the UI reports a connection error, check backend startup, `VITE_API_BASE_URL`, and exact CORS origins. A 503 readiness response suggests database connectivity or credentials; healthy readiness with failing task requests can mean the schema has not been initialized. An unexpected HTML response usually means your API URL or future proxy routing points at the frontend instead. A diagnostic 404 means diagnostics are disabled or routing is wrong. Restart after changing environment files. The application deliberately does not paginate, authenticate users, or coordinate concurrent edits; keep the dataset small and the service local.
+#   s m a l l - a p p - t o - p r a c t i c e - p r o x i e s -  
+ 
